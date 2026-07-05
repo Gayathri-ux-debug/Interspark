@@ -1,4 +1,4 @@
-# TASK-1
+# TASK-2
 Motor Control Using PWM with Obstacle Detection (Embedded Systems)
 
 Project Overview :
